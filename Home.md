@@ -1,1 +1,1 @@
-Welcome to the ac-mediator wiki!
+* Basic diagram of mediator's [[architecture|Architecture]]
