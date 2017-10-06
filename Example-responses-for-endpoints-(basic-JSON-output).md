@@ -1,3 +1,6 @@
+* [Search endpoint](#search-endpoint)
+* [Services endpoint](#services-endpoint)
+
 ## Search endpoint
 
 Request: `https://m.audiocommons.org/api/v1/search/text/?q=cars&fields=*`
@@ -802,7 +805,7 @@ Response:
 }
 ```
 
-## Services 
+## Services endpoint
 
 Request: `https://m.audiocommons.org/api/v1/services/`
 
