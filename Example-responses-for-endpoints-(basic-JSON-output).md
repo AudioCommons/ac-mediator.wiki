@@ -1,5 +1,7 @@
 * [Search endpoint](#search-endpoint)
 * [Services endpoint](#services-endpoint)
+* [Download endpoint](#download-endpoint)
+* [License endpoint](#license-endpoint)
 
 ## Search endpoint
 
@@ -920,6 +922,62 @@ Response:
         }
       }
     }
+  }
+}
+```
+
+## Download endpoint
+
+Request: `https://m.audiocommons.org/api/v1/download/?acid=Freesound:1234`
+
+Response:
+```
+{
+  "meta": {
+    "response_id": "a2294948-c95a-460c-8873-ba67617abd17",
+    "status": "FI",
+    "n_expected_responses": 1,
+    "n_received_responses": 1,
+    "sent_timestamp": "2017-10-06 14:07:11.909629",
+    "collect_url": "https://m.audiocommons.org/api/v1/collect/?rid=a2294948-c95a-460c-8873-ba67617abd17",
+    "current_timestamp": "2017-10-06 14:07:12.394954"
+  },
+  "contents": {
+    "Freesound": {
+      "download_url": "https://freesound.org/apiv2/download/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo3MzUxNzUsImV4cCI6MTUwNzI5NTIzMiwiY2xpZW50X2lkIjoibnl3SEZhVXZwMXFsR1FKSDJvNzMiLCJzb3VuZF9pZCI6MTIzNH0.Nb2HfDlHXG3L6K4KVjC0EaU9AND1lz5qCTo5P03CC5k/"
+    }
+  },
+  "warnings": {
+  },
+  "errors": {
+  }
+}
+```
+
+## License endpoint
+
+Request: `https://m.audiocommons.org/api/v1/license/?acid=Jamendo:1162014`
+
+Response:
+```
+{
+  "meta": {
+    "response_id": "f16b9e6a-2a13-4af0-abf7-1c29e6db18ad",
+    "status": "FI",
+    "n_expected_responses": 1,
+    "n_received_responses": 1,
+    "sent_timestamp": "2017-10-06 14:08:54.189915",
+    "collect_url": "https://m.audiocommons.org/api/v1/collect/?rid=f16b9e6a-2a13-4af0-abf7-1c29e6db18ad",
+    "current_timestamp": "2017-10-06 14:08:54.819186"
+  },
+  "contents": {
+    "Jamendo": {
+      "license_url": "https://licensing.jamendo.com/track/1162014"
+    }
+  },
+  "warnings": {
+  },
+  "errors": {
   }
 }
 ```
