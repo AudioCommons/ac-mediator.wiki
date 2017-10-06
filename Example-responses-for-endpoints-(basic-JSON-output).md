@@ -1,7 +1,160 @@
-* [Search endpoint](#search-endpoint)
+In this page there are some examples of Audio Commons API requests and responses for the most common use cases. Note that in the case of endpoint returning [aggregated responses](https://m.audiocommons.org/docs/api_overview.html#aggregated-responses) (asynchronous), we already show the contents of the `collect_url` endpoint.
+
+"Synchronous" respones:
 * [Services endpoint](#services-endpoint)
+
+"Asynchronous" responses ([aggregated response](https://m.audiocommons.org/docs/api_overview.html#aggregated-responses)):
+* [Search endpoint](#search-endpoint)
 * [Download endpoint](#download-endpoint)
 * [License endpoint](#license-endpoint)
+
+
+## Services endpoint
+
+Request: `https://m.audiocommons.org/api/v1/services/`
+
+Response:
+```
+{
+  "count": 3,
+  "services": {
+    "Europeana": {
+      "id": "yut787u4",
+      "url": "http://www.europeana.eu",
+      "components": [
+        "text_search"
+      ],
+      "description": {
+        "text_search": {
+          "supported_fields": [
+            "ac:author",
+            "ac:id",
+            "ac:license",
+            "ac:name",
+            "ac:preview_url",
+            "ac:url"
+          ],
+          "supported_sort_options": [
+            "-created",
+            "created"
+          ]
+        }
+      }
+    },
+    "Freesound": {
+      "id": "aaa099c0",
+      "url": "http://www.freesound.org",
+      "components": [
+        "download",
+        "text_search"
+      ],
+      "description": {
+        "download": {
+          "acid_domains": [
+            "Freesound"
+          ]
+        },
+        "text_search": {
+          "supported_fields": [
+            "ac:url",
+            "ac:name",
+            "ac:author",
+            "ac:tags",
+            "ac:duration",
+            "ac:filesize",
+            "ac:channels",
+            "ac:bitrate",
+            "ac:bitdepth",
+            "ac:samplerate",
+            "ac:format",
+            "ac:collection_url",
+            "ac:description",
+            "ac:license_deed_url",
+            "ac:author_url",
+            "ac:id",
+            "ac:license",
+            "ac:preview_url",
+            "ac:timestamp"
+          ],
+          "supported_sort_options": [
+            "-relevance",
+            "-popularity",
+            "popularity",
+            "-duration",
+            "duration",
+            "-downloads",
+            "downloads",
+            "-created",
+            "created"
+          ]
+        }
+      }
+    },
+    "Jamendo": {
+      "id": "tya056c0",
+      "url": "http://www.jamendo.com",
+      "components": [
+        "download",
+        "licensing",
+        "text_search"
+      ],
+      "description": {
+        "download": {
+          "acid_domains": [
+            "Jamendo"
+          ]
+        },
+        "licensing": {
+          "acid_domains": [
+            "Jamendo"
+          ]
+        },
+        "text_search": {
+          "supported_fields": [
+            "ac:url",
+            "ac:name",
+            "ac:author",
+            "ac:preview_url",
+            "ac:id",
+            "ac:license",
+            "ac:tags"
+          ],
+          "supported_sort_options": [
+          ]
+        }
+      }
+    }
+  }
+}
+```
+
+## Download endpoint
+
+Request: `https://m.audiocommons.org/api/v1/download/?acid=Freesound:1234`
+
+Response:
+```
+{
+  "meta": {
+    "response_id": "a2294948-c95a-460c-8873-ba67617abd17",
+    "status": "FI",
+    "n_expected_responses": 1,
+    "n_received_responses": 1,
+    "sent_timestamp": "2017-10-06 14:07:11.909629",
+    "collect_url": "https://m.audiocommons.org/api/v1/collect/?rid=a2294948-c95a-460c-8873-ba67617abd17",
+    "current_timestamp": "2017-10-06 14:07:12.394954"
+  },
+  "contents": {
+    "Freesound": {
+      "download_url": "https://freesound.org/apiv2/download/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo3MzUxNzUsImV4cCI6MTUwNzI5NTIzMiwiY2xpZW50X2lkIjoibnl3SEZhVXZwMXFsR1FKSDJvNzMiLCJzb3VuZF9pZCI6MTIzNH0.Nb2HfDlHXG3L6K4KVjC0EaU9AND1lz5qCTo5P03CC5k/"
+    }
+  },
+  "warnings": {
+  },
+  "errors": {
+  }
+}
+```
 
 ## Search endpoint
 
@@ -801,153 +954,6 @@ Response:
       "Can't return unsupported field ac:channels",
       "Can't return unsupported field ac:author_url"
     ]
-  },
-  "errors": {
-  }
-}
-```
-
-## Services endpoint
-
-Request: `https://m.audiocommons.org/api/v1/services/`
-
-Response:
-```
-{
-  "count": 3,
-  "services": {
-    "Europeana": {
-      "id": "yut787u4",
-      "url": "http://www.europeana.eu",
-      "components": [
-        "text_search"
-      ],
-      "description": {
-        "text_search": {
-          "supported_fields": [
-            "ac:author",
-            "ac:id",
-            "ac:license",
-            "ac:name",
-            "ac:preview_url",
-            "ac:url"
-          ],
-          "supported_sort_options": [
-            "-created",
-            "created"
-          ]
-        }
-      }
-    },
-    "Freesound": {
-      "id": "aaa099c0",
-      "url": "http://www.freesound.org",
-      "components": [
-        "download",
-        "text_search"
-      ],
-      "description": {
-        "download": {
-          "acid_domains": [
-            "Freesound"
-          ]
-        },
-        "text_search": {
-          "supported_fields": [
-            "ac:url",
-            "ac:name",
-            "ac:author",
-            "ac:tags",
-            "ac:duration",
-            "ac:filesize",
-            "ac:channels",
-            "ac:bitrate",
-            "ac:bitdepth",
-            "ac:samplerate",
-            "ac:format",
-            "ac:collection_url",
-            "ac:description",
-            "ac:license_deed_url",
-            "ac:author_url",
-            "ac:id",
-            "ac:license",
-            "ac:preview_url",
-            "ac:timestamp"
-          ],
-          "supported_sort_options": [
-            "-relevance",
-            "-popularity",
-            "popularity",
-            "-duration",
-            "duration",
-            "-downloads",
-            "downloads",
-            "-created",
-            "created"
-          ]
-        }
-      }
-    },
-    "Jamendo": {
-      "id": "tya056c0",
-      "url": "http://www.jamendo.com",
-      "components": [
-        "download",
-        "licensing",
-        "text_search"
-      ],
-      "description": {
-        "download": {
-          "acid_domains": [
-            "Jamendo"
-          ]
-        },
-        "licensing": {
-          "acid_domains": [
-            "Jamendo"
-          ]
-        },
-        "text_search": {
-          "supported_fields": [
-            "ac:url",
-            "ac:name",
-            "ac:author",
-            "ac:preview_url",
-            "ac:id",
-            "ac:license",
-            "ac:tags"
-          ],
-          "supported_sort_options": [
-          ]
-        }
-      }
-    }
-  }
-}
-```
-
-## Download endpoint
-
-Request: `https://m.audiocommons.org/api/v1/download/?acid=Freesound:1234`
-
-Response:
-```
-{
-  "meta": {
-    "response_id": "a2294948-c95a-460c-8873-ba67617abd17",
-    "status": "FI",
-    "n_expected_responses": 1,
-    "n_received_responses": 1,
-    "sent_timestamp": "2017-10-06 14:07:11.909629",
-    "collect_url": "https://m.audiocommons.org/api/v1/collect/?rid=a2294948-c95a-460c-8873-ba67617abd17",
-    "current_timestamp": "2017-10-06 14:07:12.394954"
-  },
-  "contents": {
-    "Freesound": {
-      "download_url": "https://freesound.org/apiv2/download/eyJhbGciOiJIUzI1NiIsInR5cCI6IkpXVCJ9.eyJ1c2VyX2lkIjo3MzUxNzUsImV4cCI6MTUwNzI5NTIzMiwiY2xpZW50X2lkIjoibnl3SEZhVXZwMXFsR1FKSDJvNzMiLCJzb3VuZF9pZCI6MTIzNH0.Nb2HfDlHXG3L6K4KVjC0EaU9AND1lz5qCTo5P03CC5k/"
-    }
-  },
-  "warnings": {
   },
   "errors": {
   }
