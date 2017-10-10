@@ -1,6 +1,6 @@
-Examples using JSON-LD format
+# JSON-LD: Examples
 * Services
-* Downoad
+* Download
 * Search
-  1. [Simple List Option](Search-Endpoint-LD:-Simple-List-Option)
+  1. [Simple List Option](./Search-Endpoint-LD:-Simple-List-Option)
 * License
