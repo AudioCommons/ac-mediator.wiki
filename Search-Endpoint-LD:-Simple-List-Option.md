@@ -6,6 +6,36 @@ TODO: add the JSON-LD context
 
 Request: `https://m.audiocommons.org/api/v1/search/text/?q=cars&fields=*`
 
+JSON-LD Context (e.g., available at `http://audiocommons.org/contexts/main.jsonld`):
+```
+{
+  "ac": "http://audiocommons.org/ns/audiocommons#",
+  "dc": "http://purl.org/dc/terms/",
+  "cc": "https://creativecommons.org/ns#",
+  "ccLicenses": "https://creativecommons.org/licenses/by-nc/",
+  "fs": "http://audiocommons.org/ns/freesound/",
+  "fsSound": "http://audiocommons.org/ns/freesound/sounds/",
+  "fsArtist": "http://audiocommons.org/ns/freesound/artists/",
+  "membersCount": {"@id": "ac:membersCount", "@type": "xsd:int"},
+  "num_results": {"@id": "ac:membersCount", "@type": "xsd:int"},
+  "collectionAsList": {"@id": "ac:collectionAsList", "@container": "@list"},
+  "results": {"@id": "ac:collectionAsList", "@container": "@list"},
+  "homepage": {"@id": "ac:homepage", "@type": "@id"},
+  "title": "dc:title",
+  "name": "dc:title",
+  "compiler": { "@reverse": "ac:compiled" },
+  "license": {"@id": "cc:license", "@type": "@id"},
+  "preview": {"@id": "ac:preview", "@type": "@id"},
+  "preview_url": {"@id": "ac:preview", "@type": "@id"}
+}
+```
+
+Response Headers (excerpt):
+```
+Content-Type: application/json
+Link: <http://audiocommons.org/contexts/main.jsonld>; rel="http://www.w3.org/ns/json-ld#context"; type="application/ld+json"
+```
+
 Response:
 ```
 {
@@ -25,9 +55,9 @@ Response:
         {
           "ac:author": "Nappasantana",
           "ac:id": "Jamendo:1016857",
-          "ac:license": "BY-NC-SA",
-          "ac:name": "KCAGM & MOB",
-          "ac:preview_url": "https://mp3d.jamendo.com/download/track/1016857/mp32/",
+          "license": "BY-NC-SA",
+          "name": "KCAGM & MOB",
+          "preview_url": "https://mp3d.jamendo.com/download/track/1016857/mp32/",
           "ac:tags": [
             "cars",
             "mob",
@@ -38,9 +68,9 @@ Response:
         {
           "ac:author": "Naturalbodyartist",
           "ac:id": "Jamendo:1326587",
-          "ac:license": "BY-NC-SA",
-          "ac:name": "therace",
-          "ac:preview_url": "https://mp3d.jamendo.com/download/track/1326587/mp32/",
+          "license": "BY-NC-SA",
+          "name": "therace",
+          "preview_url": "https://mp3d.jamendo.com/download/track/1326587/mp32/",
           "ac:tags": [
             "rock",
             "ambient",
@@ -53,9 +83,9 @@ Response:
         {
           "ac:author": "Out Of Orion (Ox3)",
           "ac:id": "Jamendo:1318996",
-          "ac:license": "BY-NC-ND",
-          "ac:name": "Cars On The Road",
-          "ac:preview_url": "https://mp3d.jamendo.com/download/track/1318996/mp32/",
+          "license": "BY-NC-ND",
+          "name": "Cars On The Road",
+          "preview_url": "https://mp3d.jamendo.com/download/track/1318996/mp32/",
           "ac:tags": [
             "ambient",
             "chillout",
@@ -128,10 +158,10 @@ Response:
           "ac:filesize": 6980752,
           "ac:format": "wav",
           "ac:id": "Freesound:170992",
-          "ac:license": "CC0",
+          "license": "CC0",
           "ac:license_deed_url": "http://creativecommons.org/publicdomain/zero/1.0/",
-          "ac:name": "Nordschleife_Vorkriegsrennwagen_1.wav",
-          "ac:preview_url": "https://freesound.org/data/previews/170/170992_142024-hq.ogg",
+          "name": "Nordschleife_Vorkriegsrennwagen_1.wav",
+          "preview_url": "https://freesound.org/data/previews/170/170992_142024-hq.ogg",
           "ac:samplerate": 48000.0,
           "ac:tags": [
             "bentley",
@@ -157,10 +187,10 @@ Response:
           "ac:filesize": 48915012,
           "ac:format": "wav",
           "ac:id": "Freesound:385285",
-          "ac:license": "CC0",
+          "license": "CC0",
           "ac:license_deed_url": "http://creativecommons.org/publicdomain/zero/1.0/",
-          "ac:name": "01 - Cars across_city.wav",
-          "ac:preview_url": "https://freesound.org/data/previews/385/385285_3596390-hq.ogg",
+          "name": "01 - Cars across_city.wav",
+          "preview_url": "https://freesound.org/data/previews/385/385285_3596390-hq.ogg",
           "ac:samplerate": 48000.0,
           "ac:tags": [
             "city",
