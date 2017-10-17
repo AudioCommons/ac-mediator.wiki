@@ -2,8 +2,6 @@ An example request to the `/search` endpoint, with a JSON-LD response.
 This the same request as in [the simple JSON example](./Example-responses-for-endpoints-%28basic-JSON-output%29#services-endpoint).
 In this JSON-LD mapping option the JSON of the response stays the same.
 
-TODO: add the JSON-LD context
-
 Request: `https://m.audiocommons.org/api/v1/search/text/?q=cars&fields=*`
 
 JSON-LD Context (e.g., available at `http://audiocommons.org/contexts/main.jsonld`):
