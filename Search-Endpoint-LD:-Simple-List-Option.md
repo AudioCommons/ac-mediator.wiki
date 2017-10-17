@@ -13,6 +13,7 @@ JSON-LD Context (e.g., available at `http://audiocommons.org/contexts/main.jsonl
   "dc": "http://purl.org/dc/terms/",
   "cc": "https://creativecommons.org/ns#",
   "ccLicenses": "https://creativecommons.org/licenses/by-nc/",
+  "Jamendo": "http://audiocommons.org/ns/jamendo/sounds/",
   "fs": "http://audiocommons.org/ns/freesound/",
   "fsSound": "http://audiocommons.org/ns/freesound/sounds/",
   "fsArtist": "http://audiocommons.org/ns/freesound/artists/",
@@ -26,7 +27,8 @@ JSON-LD Context (e.g., available at `http://audiocommons.org/contexts/main.jsonl
   "compiler": { "@reverse": "ac:compiled" },
   "license": {"@id": "cc:license", "@type": "@id"},
   "preview": {"@id": "ac:preview", "@type": "@id"},
-  "preview_url": {"@id": "ac:preview", "@type": "@id"}
+  "preview_url": {"@id": "ac:preview", "@type": "@id"},
+  "contents": {"@id": "ac:memberNodeContent", "@container": "@index"}
 }
 ```
 
