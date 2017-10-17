@@ -25,7 +25,7 @@ JSON-LD Context (e.g., available at `http://audiocommons.org/contexts/main.jsonl
   "license": {"@id": "cc:license", "@type": "@id"},
   "preview": {"@id": "ac:preview", "@type": "@id"},
   "preview_url": {"@id": "ac:preview", "@type": "@id"},
-  "contents": {"@id": "ac:memberNodeContent", "@container": "@index"},
+  "contents": {"@id": "ac:memberNodeContent", "@container": "@id"},
 
   "Jamendo": "http://audiocommons.org/ns/jamendo/sounds/",
   "fs": "http://audiocommons.org/ns/freesound/",
