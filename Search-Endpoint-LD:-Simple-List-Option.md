@@ -4,7 +4,8 @@ An example request to the `/search` endpoint, with a JSON-LD response.
 This the same request as in [the simple JSON example](./Example-responses-for-endpoints-%28basic-JSON-output%29#services-endpoint).
 
 This JSON-LD mapping option has the following properties:
-- the JSON of the response is almost the same, but avoiding the usage of `ac:` prefix;
+- the response is still simple JSON and almost the same as now, but avoiding the usage of `ac:` prefix;
+- a fixed JSON-LD context (for all `/search` requests) is linked using an HTTP header in the response;
 - it requires using version 1.1 of JSON-LD (for `"@container": "@type"`), which is not currently supported by available Python/JS libraries;
 - it requires inference using Audio Commons ontology to derive a consistent RDF graph;
 - it possibly requires some added axiomatic-triples/specific-ontology for the API service (e.g., association among result sets and services from which are originated).
@@ -12,6 +13,11 @@ This JSON-LD mapping option has the following properties:
 **Status**: missing mapping of some properties and service identification
 
 **Test**: partially passing JSON-LD expansion (version 1.1 features non-testable with current software)
+
+**TODO**:
+- map remaining properties
+- test dynamic context (only in version 1.1?) for service identification
+- modularize JSON-LD context
 
 # Detailed Example
 
