@@ -56,6 +56,8 @@ JSON-LD Context (e.g., available at `http://audiocommons.org/contexts/main.jsonl
   "bitdepth": {"@id": "ac:encodesDigitalSignalWithBitsPerSample", "@type": "xsd:int"},
   "channels": {"@id": "ac:encodesDigitalSignalWithChannels", "@type": "xsd:int"},
   "samplerate": {"@id": "ac:encodesDigitalSignalWithSampleRate", "@type": "xsd:int"},
+
+  "tags": "ac:audioCategoryWithLabel",
    
   "membersCount": {"@id": "ac:membersCount", "@type": "xsd:int"},
   "num_results": {"@id": "ac:membersCount", "@type": "xsd:int"},
@@ -97,7 +99,7 @@ Response:
           "license": "BY-NC-SA",
           "name": "KCAGM & MOB",
           "preview_url": "https://mp3d.jamendo.com/download/track/1016857/mp32/",
-          "ac:tags": [
+          "tags": [
             "cars",
             "mob",
             "clothes"
@@ -110,7 +112,7 @@ Response:
           "license": "BY-NC-SA",
           "name": "therace",
           "preview_url": "https://mp3d.jamendo.com/download/track/1326587/mp32/",
-          "ac:tags": [
+          "tags": [
             "rock",
             "ambient",
             "cars",
@@ -125,7 +127,7 @@ Response:
           "license": "BY-NC-ND",
           "name": "Cars On The Road",
           "preview_url": "https://mp3d.jamendo.com/download/track/1318996/mp32/",
-          "ac:tags": [
+          "tags": [
             "ambient",
             "chillout",
             "soundscape",
@@ -157,7 +159,7 @@ Response:
           "name": "Inside Car Ambience Next to School More Quiet Version.wav",
           "preview_url": "https://freesound.org/data/previews/326/326146_5622605-hq.ogg",
           "samplerate": 48000.0,
-          "ac:tags": [
+          "tags": [
             "primary",
             "Next",
             "Environment",
@@ -202,7 +204,7 @@ Response:
           "name": "Nordschleife_Vorkriegsrennwagen_1.wav",
           "preview_url": "https://freesound.org/data/previews/170/170992_142024-hq.ogg",
           "samplerate": 48000.0,
-          "ac:tags": [
+          "tags": [
             "bentley",
             "Vintage",
             "cars",
@@ -231,7 +233,7 @@ Response:
           "name": "01 - Cars across_city.wav",
           "preview_url": "https://freesound.org/data/previews/385/385285_3596390-hq.ogg",
           "samplerate": 48000.0,
-          "ac:tags": [
+          "tags": [
             "city",
             "urban",
             "traffic",
@@ -246,39 +248,39 @@ Response:
   },
   "warnings": {
     "Jamendo": [
-      "Can't return unsupported field ac:bitdepth",
-      "Can't return unsupported field ac:samplerate",
-      "Can't return unsupported field ac:bitrate",
+      "Can't return unsupported field bitdepth",
+      "Can't return unsupported field samplerate",
+      "Can't return unsupported field bitrate",
       "Can't return unsupported field ac:collection_url",
       "Can't return unsupported field ac:timestamp",
-      "Can't return unsupported field ac:description",
-      "Can't return unsupported field ac:license_deed_url",
-      "Can't return unsupported field ac:filesize",
+      "Can't return unsupported field description",
+      "Can't return unsupported field license_deed_url",
+      "Can't return unsupported field filesize",
       "Parameter 'size' not supported",
       "Can't return unsupported field ac:collection",
-      "Can't return unsupported field ac:duration",
-      "Can't return unsupported field ac:channels",
-      "Can't return unsupported field ac:format",
-      "Can't return unsupported field ac:author_url"
+      "Can't return unsupported field duration",
+      "Can't return unsupported field channels",
+      "Can't return unsupported field format",
+      "Can't return unsupported field author_url"
     ],
     "Freesound": [
       "Can't return unsupported field ac:collection"
     ],
     "Europeana": [
-      "Can't return unsupported field ac:bitdepth",
-      "Can't return unsupported field ac:samplerate",
-      "Can't return unsupported field ac:bitrate",
+      "Can't return unsupported field bitdepth",
+      "Can't return unsupported field samplerate",
+      "Can't return unsupported field bitrate",
       "Can't return unsupported field ac:collection_url",
       "Can't return unsupported field ac:timestamp",
-      "Can't return unsupported field ac:description",
-      "Can't return unsupported field ac:license_deed_url",
-      "Can't return unsupported field ac:filesize",
-      "Can't return unsupported field ac:tags",
+      "Can't return unsupported field description",
+      "Can't return unsupported field license_deed_url",
+      "Can't return unsupported field filesize",
+      "Can't return unsupported field tags",
       "Can't return unsupported field ac:collection",
-      "Can't return unsupported field ac:format",
-      "Can't return unsupported field ac:duration",
-      "Can't return unsupported field ac:channels",
-      "Can't return unsupported field ac:author_url"
+      "Can't return unsupported field format",
+      "Can't return unsupported field duration",
+      "Can't return unsupported field channels",
+      "Can't return unsupported field author_url"
     ]
   },
   "errors": {
