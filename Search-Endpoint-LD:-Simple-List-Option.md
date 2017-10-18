@@ -41,7 +41,7 @@ JSON-LD Context (e.g., available at `http://audiocommons.org/contexts/main.jsonl
   "description": "dc:description",
   "compiler": {"@reverse": "ac:compiled"},
   "author": "ac:compilerAgentName",
-  "author_url": {"@reverse": "ac:compiled"},
+  "author_url": {"@reverse": "ac:compiled", "@type": "@id"},
   "license": "ac:licenseCode",
   "license_deed_url": {"@id": "cc:license", "@type": "@id"},
   "preview": {"@id": "ac:preview", "@type": "@id"},
