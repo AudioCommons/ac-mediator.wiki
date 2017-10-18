@@ -46,7 +46,7 @@ JSON-LD Context (e.g., available at `http://audiocommons.org/contexts/main.jsonl
   "license_deed_url": {"@id": "cc:license", "@type": "@id"},
   "preview": {"@id": "ac:preview", "@type": "@id"},
   "preview_url": {"@id": "ac:preview", "@type": "@id"},
-  "contents": {"@id": "ac:memberNodeAudioCollectionNodeWithNodeContent", "@container": "@index"},
+  "contents": {"@id": "ac:memberNodeAudioCollectionNodeWithNodeContent", "@container": "@type"},
   "duration": {"@id": "ac:duration", "@type": "xsd:float"},
   "collection_url": {"@id": "ac:principalContainerNodeIsMemberNodeOf", "@type": "@id"},
   "tags": "ac:audioCategoryWithLabel",
