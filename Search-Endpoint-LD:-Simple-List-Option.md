@@ -7,8 +7,9 @@ This JSON-LD mapping option has the following properties:
 - it requires inference using Audio Commons ontology to derive a consistent RDF graph;
 - it possibly requires some added axiomatic-triples/specific-ontology for the API service (e.g., association among result sets and services from which are originated).
 
-Status: missing mapping of some properties and service identification
-Test: partially passing JSON-LD expansion (version 1.1 features non-testable with current software)
+*Status*: missing mapping of some properties and service identification
+
+*Test*: partially passing JSON-LD expansion (version 1.1 features non-testable with current software)
 
 Request: `https://m.audiocommons.org/api/v1/search/text/?q=cars&fields=*`
 
