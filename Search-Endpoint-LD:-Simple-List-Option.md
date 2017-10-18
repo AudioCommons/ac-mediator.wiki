@@ -33,18 +33,24 @@ JSON-LD Context (e.g., available at `http://audiocommons.org/contexts/main.jsonl
   "cc": "https://creativecommons.org/ns#",
   "ccLicenses": "https://creativecommons.org/licenses/by-nc/",
 
-  "membersCount": {"@id": "ac:membersCount", "@type": "xsd:int"},
-  "num_results": {"@id": "ac:membersCount", "@type": "xsd:int"},
-  "collectionAsList": {"@id": "ac:collectionAsList", "@container": "@list"},
-  "results": {"@id": "ac:collectionAsList", "@container": "@list"},
+  "id": "@id",
   "homepage": {"@id": "ac:homepage", "@type": "@id"},
+  "url": {"@id": "ac:homepage", "@type": "@id"},
   "title": "dc:title",
   "name": "dc:title",
+  "description": "dc:description",
   "compiler": { "@reverse": "ac:compiled" },
+  "author": { "@reverse": "ac:compiled" },
+  "author_url": { "@id": "ac:compilerHomepage", "@type": "@id"},
   "license": {"@id": "cc:license", "@type": "@id"},
   "preview": {"@id": "ac:preview", "@type": "@id"},
   "preview_url": {"@id": "ac:preview", "@type": "@id"},
   "contents": {"@id": "ac:memberNodeContent", "@container": "@type"},
+
+  "membersCount": {"@id": "ac:membersCount", "@type": "xsd:int"},
+  "num_results": {"@id": "ac:membersCount", "@type": "xsd:int"},
+  "collectionAsList": {"@id": "ac:collectionAsList", "@container": "@list"},
+  "results": {"@id": "ac:collectionAsList", "@container": "@list"},
 
   "Jamendo": "http://audiocommons.org/ns/jamendo/sounds/",
   "fs": "http://audiocommons.org/ns/freesound/",
@@ -76,8 +82,8 @@ Response:
       "num_results": null,
       "results": [
         {
-          "ac:author": "Nappasantana",
-          "ac:id": "Jamendo:1016857",
+          "author": "Nappasantana",
+          "id": "Jamendo:1016857",
           "license": "BY-NC-SA",
           "name": "KCAGM & MOB",
           "preview_url": "https://mp3d.jamendo.com/download/track/1016857/mp32/",
@@ -86,11 +92,11 @@ Response:
             "mob",
             "clothes"
           ],
-          "ac:url": "http://www.jamendo.com/track/1016857"
+          "url": "http://www.jamendo.com/track/1016857"
         },
         {
-          "ac:author": "Naturalbodyartist",
-          "ac:id": "Jamendo:1326587",
+          "author": "Naturalbodyartist",
+          "id": "Jamendo:1326587",
           "license": "BY-NC-SA",
           "name": "therace",
           "preview_url": "https://mp3d.jamendo.com/download/track/1326587/mp32/",
@@ -101,11 +107,11 @@ Response:
             "race",
             "victory"
           ],
-          "ac:url": "http://www.jamendo.com/track/1326587"
+          "url": "http://www.jamendo.com/track/1326587"
         },
         {
-          "ac:author": "Out Of Orion (Ox3)",
-          "ac:id": "Jamendo:1318996",
+          "author": "Out Of Orion (Ox3)",
+          "id": "Jamendo:1318996",
           "license": "BY-NC-ND",
           "name": "Cars On The Road",
           "preview_url": "https://mp3d.jamendo.com/download/track/1318996/mp32/",
@@ -117,7 +123,7 @@ Response:
             "cars",
             "soundeffects"
           ],
-          "ac:url": "http://www.jamendo.com/track/1318996"
+          "url": "http://www.jamendo.com/track/1318996"
         }
       ]
     },
@@ -125,17 +131,17 @@ Response:
       "num_results": 6611,
       "results": [
         {
-          "ac:author": "15050_Francois",
-          "ac:author_url": "https://www.freesound.org/apiv2/users/15050_Francois/",
+          "author": "15050_Francois",
+          "author_url": "https://www.freesound.org/apiv2/users/15050_Francois/",
           "ac:bitdepth": 24,
           "ac:bitrate": 2250,
           "ac:channels": 2,
           "ac:collection_url": null,
-          "ac:description": "The ambience/room tone of a car, switched off and closed windows next to a primary school while the children are having break time. A more quiet version of my other \"Inside Car Next To School Ambience\" recording",
+          "description": "The ambience/room tone of a car, switched off and closed windows next to a primary school while the children are having break time. A more quiet version of my other \"Inside Car Next To School Ambience\" recording",
           "ac:duration": 248.5,
           "ac:filesize": 71568736,
           "ac:format": "wav",
-          "ac:id": "Freesound:326146",
+          "id": "Freesound:326146",
           "ac:license": "BY-NC",
           "ac:license_deed_url": "http://creativecommons.org/licenses/by-nc/3.0/",
           "ac:name": "Inside Car Ambience Next to School More Quiet Version.wav",
@@ -167,20 +173,20 @@ Response:
             "Transport"
           ],
           "ac:timestamp": "2015-10-26 14:11:30",
-          "ac:url": "https://freesound.org/people/15050_Francois/sounds/326146/"
+          "url": "https://freesound.org/people/15050_Francois/sounds/326146/"
         },
         {
-          "ac:author": "jungh001",
-          "ac:author_url": "https://www.freesound.org/apiv2/users/jungh001/",
+          "author": "jungh001",
+          "author_url": "https://www.freesound.org/apiv2/users/jungh001/",
           "ac:bitdepth": 24,
           "ac:bitrate": 2250,
           "ac:channels": 2,
           "ac:collection_url": null,
-          "ac:description": "Famous Nürburgring Nordschleife, Cars from 1925- 1940.",
+          "description": "Famous Nürburgring Nordschleife, Cars from 1925- 1940.",
           "ac:duration": 24.2347,
           "ac:filesize": 6980752,
           "ac:format": "wav",
-          "ac:id": "Freesound:170992",
+          "id": "Freesound:170992",
           "license": "CC0",
           "ac:license_deed_url": "http://creativecommons.org/publicdomain/zero/1.0/",
           "name": "Nordschleife_Vorkriegsrennwagen_1.wav",
@@ -196,20 +202,20 @@ Response:
             "racing"
           ],
           "ac:timestamp": "2012-12-03 10:49:33",
-          "ac:url": "https://freesound.org/people/jungh001/sounds/170992/"
+          "url": "https://freesound.org/people/jungh001/sounds/170992/"
         },
         {
-          "ac:author": "semenov_nick",
-          "ac:author_url": "https://www.freesound.org/apiv2/users/semenov_nick/",
+          "author": "semenov_nick",
+          "author_url": "https://www.freesound.org/apiv2/users/semenov_nick/",
           "ac:bitdepth": 32,
           "ac:bitrate": 3001,
           "ac:channels": 2,
           "ac:collection_url": "https://freesound.org/apiv2/packs/21409/",
-          "ac:description": "Recorded in Moscow. Cars across on street.",
+          "description": "Recorded in Moscow. Cars across on street.",
           "ac:duration": 127.321,
           "ac:filesize": 48915012,
           "ac:format": "wav",
-          "ac:id": "Freesound:385285",
+          "id": "Freesound:385285",
           "license": "CC0",
           "ac:license_deed_url": "http://creativecommons.org/publicdomain/zero/1.0/",
           "name": "01 - Cars across_city.wav",
@@ -223,7 +229,7 @@ Response:
             "cars"
           ],
           "ac:timestamp": "2017-03-24 12:47:58",
-          "ac:url": "https://freesound.org/people/semenov_nick/sounds/385285/"
+          "url": "https://freesound.org/people/semenov_nick/sounds/385285/"
         }
       ]
     }
