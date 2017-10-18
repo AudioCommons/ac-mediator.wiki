@@ -10,12 +10,12 @@ This JSON-LD mapping option has the following properties:
 - it requires inference using Audio Commons ontology to derive a consistent RDF graph;
 - it possibly requires some added axiomatic-triples/specific-ontology for the API service (e.g., association among result sets and services from which are originated).
 
-**Status**: missing mapping of some properties and service identification
+**Status**: missing mapping of meta properties and service identification
 
 **Test**: partially passing JSON-LD expansion (version 1.1 features non-testable with current software)
 
 **TODO**:
-- map remaining properties
+- map meta properties (`.meta`, `.warnings`, and `.errors`)
 - test dynamic context (only in version 1.1?) for service identification
 - modularize JSON-LD context
 
