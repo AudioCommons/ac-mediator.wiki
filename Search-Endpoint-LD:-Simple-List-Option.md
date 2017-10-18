@@ -50,6 +50,7 @@ JSON-LD Context (e.g., available at `http://audiocommons.org/contexts/main.jsonl
   "duration": {"@id": "ac:duration", "@type": "xsd:float"},
   "collection_url": {"@id": "ac:principalContainerNodeIsMemberNodeOf", "@type": "@id"},
   "tags": "ac:audioCategoryWithLabel",
+  "timestamp": {"@id": "ac:isPublishedAudioManifetationOfAudioPublicationWithTimeInstantInXSDDateTime", "@type": "xsd:dateTime"},
     
   "filesize": {"@id": "ac:availableAsAudioFileWithFileSize", "@type": "xsd:int"},
   "bitrate": {"@id": "ac:availableAsAudioFileWithBitRate", "@type": "xsd:int"},
@@ -147,7 +148,7 @@ Response:
           "bitdepth": 24,
           "bitrate": 2250,
           "channels": 2,
-          "ac:collection_url": null,
+          "collection_url": null,
           "description": "The ambience/room tone of a car, switched off and closed windows next to a primary school while the children are having break time. A more quiet version of my other \"Inside Car Next To School Ambience\" recording",
           "duration": 248.5,
           "filesize": 71568736,
@@ -183,7 +184,7 @@ Response:
             "Motor",
             "Transport"
           ],
-          "ac:timestamp": "2015-10-26 14:11:30",
+          "timestamp": "2015-10-26 14:11:30",
           "url": "https://freesound.org/people/15050_Francois/sounds/326146/"
         },
         {
@@ -192,7 +193,7 @@ Response:
           "bitdepth": 24,
           "bitrate": 2250,
           "channels": 2,
-          "ac:collection_url": null,
+          "collection_url": null,
           "description": "Famous Nürburgring Nordschleife, Cars from 1925- 1940.",
           "duration": 24.2347,
           "filesize": 6980752,
@@ -212,7 +213,7 @@ Response:
             "mercedes",
             "racing"
           ],
-          "ac:timestamp": "2012-12-03 10:49:33",
+          "timestamp": "2012-12-03 10:49:33",
           "url": "https://freesound.org/people/jungh001/sounds/170992/"
         },
         {
@@ -221,7 +222,7 @@ Response:
           "bitdepth": 32,
           "bitrate": 3001,
           "channels": 2,
-          "ac:collection_url": "https://freesound.org/apiv2/packs/21409/",
+          "collection_url": "https://freesound.org/apiv2/packs/21409/",
           "description": "Recorded in Moscow. Cars across on street.",
           "duration": 127.321,
           "filesize": 48915012,
@@ -239,7 +240,7 @@ Response:
             "street",
             "cars"
           ],
-          "ac:timestamp": "2017-03-24 12:47:58",
+          "timestamp": "2017-03-24 12:47:58",
           "url": "https://freesound.org/people/semenov_nick/sounds/385285/"
         }
       ]
@@ -250,32 +251,32 @@ Response:
       "Can't return unsupported field bitdepth",
       "Can't return unsupported field samplerate",
       "Can't return unsupported field bitrate",
-      "Can't return unsupported field ac:collection_url",
-      "Can't return unsupported field ac:timestamp",
+      "Can't return unsupported field collection_url",
+      "Can't return unsupported field timestamp",
       "Can't return unsupported field description",
       "Can't return unsupported field license_deed_url",
       "Can't return unsupported field filesize",
       "Parameter 'size' not supported",
-      "Can't return unsupported field ac:collection",
+      "Can't return unsupported field collection",
       "Can't return unsupported field duration",
       "Can't return unsupported field channels",
       "Can't return unsupported field format",
       "Can't return unsupported field author_url"
     ],
     "Freesound": [
-      "Can't return unsupported field ac:collection"
+      "Can't return unsupported field collection"
     ],
     "Europeana": [
       "Can't return unsupported field bitdepth",
       "Can't return unsupported field samplerate",
       "Can't return unsupported field bitrate",
-      "Can't return unsupported field ac:collection_url",
-      "Can't return unsupported field ac:timestamp",
+      "Can't return unsupported field collection_url",
+      "Can't return unsupported field timestamp",
       "Can't return unsupported field description",
       "Can't return unsupported field license_deed_url",
       "Can't return unsupported field filesize",
       "Can't return unsupported field tags",
-      "Can't return unsupported field ac:collection",
+      "Can't return unsupported field collection",
       "Can't return unsupported field format",
       "Can't return unsupported field duration",
       "Can't return unsupported field channels",
