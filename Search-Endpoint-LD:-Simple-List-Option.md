@@ -16,7 +16,6 @@ This JSON-LD mapping option has the following properties:
 
 **TODO**:
 - map meta properties (`.meta`, `.warnings`, and `.errors`)
-- test dynamic context (only in version 1.1?) for service identification
 - modularize JSON-LD context
 
 # Detailed Example
@@ -26,13 +25,13 @@ Request: `https://m.audiocommons.org/api/v1/search/text/?q=cars&fields=*`
 JSON-LD Context (e.g., available at `http://audiocommons.org/contexts/main.jsonld`):
 ```
 {
-  "@version": "1.1",
+  "@version": 1.1,
   "ac": "http://audiocommons.org/ns/audiocommons#",
   "dc": "http://purl.org/dc/terms/",
   "cc": "https://creativecommons.org/ns#",
   "ccLicenses": "https://creativecommons.org/licenses/by-nc/",
 
-  "@vocab": "http://audiocommons.org/ns/services#",
+  "@vocab": "http://audiocommons.org/ns/resultSetFromService#",
   "contents": {"@id": "ac:memberNodeAudioCollectionNodeWithNodeContent", "@container": "@type"},
   "num_results": {"@id": "ac:membersCount", "@type": "xsd:int"},
   "results": {"@id": "ac:collectionAsList", "@container": "@list"},
