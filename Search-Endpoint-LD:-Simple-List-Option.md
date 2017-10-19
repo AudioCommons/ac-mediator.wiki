@@ -27,11 +27,15 @@ JSON-LD Context (e.g., available at `http://audiocommons.org/contexts/main.jsonl
 ```
 {
   "@version": "1.1",
-  "@vocab": "http://audiocommons.org/ns/audiocommons#",
   "ac": "http://audiocommons.org/ns/audiocommons#",
   "dc": "http://purl.org/dc/terms/",
   "cc": "https://creativecommons.org/ns#",
   "ccLicenses": "https://creativecommons.org/licenses/by-nc/",
+
+  "@vocab": "http://audiocommons.org/ns/services#",
+  "contents": {"@id": "ac:memberNodeAudioCollectionNodeWithNodeContent", "@container": "@type"},
+  "num_results": {"@id": "ac:membersCount", "@type": "xsd:int"},
+  "results": {"@id": "ac:collectionAsList", "@container": "@list"},
 
   "id": "@id",
   "homepage": {"@id": "ac:homepage", "@type": "@id"},
@@ -46,7 +50,6 @@ JSON-LD Context (e.g., available at `http://audiocommons.org/contexts/main.jsonl
   "license_deed_url": {"@id": "cc:license", "@type": "@id"},
   "preview": {"@id": "ac:preview", "@type": "@id"},
   "preview_url": {"@id": "ac:preview", "@type": "@id"},
-  "contents": {"@id": "ac:memberNodeAudioCollectionNodeWithNodeContent", "@container": "@type"},
   "duration": {"@id": "ac:duration", "@type": "xsd:float"},
   "collection_url": {"@id": "ac:principalContainerNodeIsMemberNodeOf", "@type": "@id"},
   "tags": "ac:audioCategoryWithLabel",
@@ -59,11 +62,6 @@ JSON-LD Context (e.g., available at `http://audiocommons.org/contexts/main.jsonl
   "channels": {"@id": "ac:encodesDigitalSignalWithChannels", "@type": "xsd:int"},
   "samplerate": {"@id": "ac:encodesDigitalSignalWithSampleRate", "@type": "xsd:int"},
    
-  "membersCount": {"@id": "ac:membersCount", "@type": "xsd:int"},
-  "num_results": {"@id": "ac:membersCount", "@type": "xsd:int"},
-  "collectionAsList": {"@id": "ac:collectionAsList", "@container": "@list"},
-  "results": {"@id": "ac:collectionAsList", "@container": "@list"},
-
   "Jamendo": "http://audiocommons.org/ns/jamendo/sounds/",
   "fs": "http://audiocommons.org/ns/freesound/",
   "fsSound": "http://audiocommons.org/ns/freesound/sounds/",
