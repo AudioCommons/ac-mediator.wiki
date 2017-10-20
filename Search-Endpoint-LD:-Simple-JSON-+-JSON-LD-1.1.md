@@ -6,9 +6,11 @@ This the same request as in [the simple JSON example](./Example-responses-for-en
 This JSON-LD mapping option has the following properties:
 - the response is still simple JSON and almost the same as now, but avoiding the usage of `ac:` prefix;
 - a fixed JSON-LD context (for all `/search` requests) is linked using an HTTP header in the response;
-- it requires using version 1.1 of JSON-LD (for `"@container": "@type"`), which is not currently supported by available Python/JS libraries;
+- it requires using version 1.1 of JSON-LD (for `"@container": "@type"` and scoped context),
+which is not currently supported by available Python/JS libraries;
 - it requires inference using Audio Commons ontology to derive a consistent RDF graph;
-- it possibly requires some added axiomatic-triples/specific-ontology for the API service (e.g., association among result sets and services from which are originated).
+- it possibly requires some added axiomatic-triples/specific-ontology for the API service
+(e.g., association among result sets and services from which are originated).
 
 **Status**: missing mapping of meta properties and service identification
 
@@ -31,40 +33,46 @@ JSON-LD Context (e.g., available at `http://audiocommons.org/contexts/main.jsonl
   "cc": "https://creativecommons.org/ns#",
   "ccLicenses": "https://creativecommons.org/licenses/by-nc/",
 
-  "@vocab": "http://audiocommons.org/ns/resultSetFromService#",
-  "contents": {"@id": "ac:memberNodeAudioCollectionNodeWithNodeContent", "@container": "@type"},
-  "num_results": {"@id": "ac:membersCount", "@type": "xsd:int"},
-  "results": {"@id": "ac:collectionAsList", "@container": "@list"},
-
-  "id": "@id",
-  "homepage": {"@id": "ac:homepage", "@type": "@id"},
-  "url": {"@id": "ac:homepage", "@type": "@id"},
-  "title": "dc:title",
-  "name": "dc:title",
-  "description": "dc:description",
-  "compiler": {"@reverse": "ac:compiled"},
-  "author": "ac:compilerAgentName",
-  "author_url": {"@reverse": "ac:compiled", "@type": "@id"},
-  "license": "ac:licenseCode",
-  "license_deed_url": {"@id": "cc:license", "@type": "@id"},
-  "preview": {"@id": "ac:preview", "@type": "@id"},
-  "preview_url": {"@id": "ac:preview", "@type": "@id"},
-  "duration": {"@id": "ac:duration", "@type": "xsd:float"},
-  "collection_url": {"@id": "ac:principalContainerNodeIsMemberNodeOf", "@type": "@id"},
-  "tags": "ac:audioCategoryWithLabel",
-  "timestamp": {"@id": "ac:isPublishedAudioManifetationOfAudioPublicationWithTimeInstantInXSDDateTime", "@type": "xsd:dateTime"},
-    
-  "filesize": {"@id": "ac:availableAsAudioFileWithFileSize", "@type": "xsd:int"},
-  "bitrate": {"@id": "ac:availableAsAudioFileWithBitRate", "@type": "xsd:int"},
-  "format": {"@id": "ac:availableAsAudioFileWithFormat", "@type": "@id"},
-  "bitdepth": {"@id": "ac:encodesDigitalSignalWithBitsPerSample", "@type": "xsd:int"},
-  "channels": {"@id": "ac:encodesDigitalSignalWithChannels", "@type": "xsd:int"},
-  "samplerate": {"@id": "ac:encodesDigitalSignalWithSampleRate", "@type": "xsd:int"},
-   
-  "Jamendo": "http://audiocommons.org/ns/jamendo/sounds/",
-  "fs": "http://audiocommons.org/ns/freesound/",
-  "fsSound": "http://audiocommons.org/ns/freesound/sounds/",
-  "fsArtist": "http://audiocommons.org/ns/freesound/artists/"
+  "contents": {
+    "@id": "ac:memberNodeAudioCollectionNodeWithNodeContent",
+    "@container": "@type",
+    "@context": {
+      "Jamendo": "ac:jamendoResultSet",
+      "Freesound": "ac:freesoundResultSet",
+      "num_results": {"@id": "ac:membersCount", "@type": "xsd:int"},
+      "results": {
+        "@id": "ac:collectionAsList",
+        "@container": "@list",
+        "@context": {
+          "id": "@id",
+          "Jamendo": "http://audiocommons.org/ns/jamendo/sounds/",
+          "Freesound": "http://audiocommons.org/ns/freesound/sounds/",
+          "homepage": {"@id": "ac:homepage", "@type": "@id"},
+          "url": {"@id": "ac:homepage", "@type": "@id"},
+          "title": "dc:title",
+          "name": "dc:title",
+          "description": "dc:description",
+          "compiler": {"@reverse": "ac:compiled"},
+          "author": "ac:compilerAgentName",
+          "author_url": {"@reverse": "ac:compiled", "@type": "@id"},
+          "license": "ac:licenseCode",
+          "license_deed_url": {"@id": "cc:license", "@type": "@id"},
+          "preview": {"@id": "ac:preview", "@type": "@id"},
+          "preview_url": {"@id": "ac:preview", "@type": "@id"},
+          "duration": {"@id": "ac:duration", "@type": "xsd:float"},
+          "collection_url": {"@id": "ac:principalContainerNodeIsMemberNodeOf", "@type": "@id"},
+          "tags": "ac:audioCategoryWithLabel",
+          "timestamp": {"@id": "ac:isPublishedAudioManifetationOfAudioPublicationWithTimeInstantInXSDDateTime", "@type": "xsd:dateTime"},
+          "filesize": {"@id": "ac:availableAsAudioFileWithFileSize", "@type": "xsd:int"},
+          "bitrate": {"@id": "ac:availableAsAudioFileWithBitRate", "@type": "xsd:int"},
+          "format": {"@id": "ac:availableAsAudioFileWithFormat", "@type": "@id"},
+          "bitdepth": {"@id": "ac:encodesDigitalSignalWithBitsPerSample", "@type": "xsd:int"},
+          "channels": {"@id": "ac:encodesDigitalSignalWithChannels", "@type": "xsd:int"},
+          "samplerate": {"@id": "ac:encodesDigitalSignalWithSampleRate", "@type": "xsd:int"}          
+        }
+      }
+    }
+  }
 }
 ```
 
