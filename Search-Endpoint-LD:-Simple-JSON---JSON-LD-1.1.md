@@ -37,8 +37,8 @@ JSON-LD Context (e.g., available at `http://audiocommons.org/contexts/main.jsonl
     "@id": "ac:memberNodeAudioCollectionNodeWithNodeContent",
     "@container": "@type",
     "@context": {
-      "Jamendo": "ac:jamendoResultSet",
-      "Freesound": "ac:freesoundResultSet",
+      "Jamendo": "ac:JamendoResultSet",
+      "Freesound": "ac:FreesoundResultSet",
       "num_results": {"@id": "ac:membersCount", "@type": "xsd:int"},
       "results": {
         "@id": "ac:collectionAsList",
