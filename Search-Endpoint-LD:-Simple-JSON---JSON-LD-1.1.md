@@ -45,8 +45,8 @@ JSON-LD Context (e.g., available at `http://audiocommons.org/contexts/main.jsonl
         "@container": "@list",
         "@context": {
           "id": "@id",
-          "Jamendo": "http://audiocommons.org/ns/jamendo/sounds/",
-          "Freesound": "http://audiocommons.org/ns/freesound/sounds/",
+          "Jamendo": "http://audiocommons.org/ns/jamendo/service#ResultSet",
+          "Freesound": "http://audiocommons.org/ns/freesound/service#ResultSet",
           "homepage": {"@id": "ac:homepage", "@type": "@id"},
           "url": {"@id": "ac:homepage", "@type": "@id"},
           "title": "dc:title",
