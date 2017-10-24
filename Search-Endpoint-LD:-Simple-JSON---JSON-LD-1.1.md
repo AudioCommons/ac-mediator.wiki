@@ -9,12 +9,14 @@ This JSON-LD mapping option has the following properties:
 - it requires using version 1.1 of JSON-LD (for `"@container": "@type"` and scoped context),
 which is not currently supported by available Python/JS libraries;
 - it requires inference using Audio Commons ontology to derive a consistent RDF graph;
+- it requires enriching the Audio Commons ontology with shortcuts that are only
+  relevant to the mediator;
 - it possibly requires some added axiomatic-triples/specific-ontology for the API service
 (e.g., association among result sets and services from which are originated).
 
 **Status**: missing mapping of meta properties and service identification
 
-**Test**: partially passing JSON-LD expansion (version 1.1 features non-testable with current software)
+**Test**: JSON-LD expansion to be tested
 
 **TODO**:
 - map meta properties (`.meta`, `.warnings`, and `.errors`)
@@ -37,16 +39,16 @@ JSON-LD Context (e.g., available at `http://audiocommons.org/contexts/main.jsonl
     "@id": "ac:memberNodeAudioCollectionNodeWithNodeContent",
     "@container": "@type",
     "@context": {
-      "Jamendo": "ac:JamendoResultSet",
-      "Freesound": "ac:FreesoundResultSet",
+      "Jamendo": "http://audiocommons.org/ns/jamendo/service#ResultSet",
+      "Freesound": "http://audiocommons.org/ns/freesound/service#ResultSet",
       "num_results": {"@id": "ac:membersCount", "@type": "xsd:int"},
       "results": {
         "@id": "ac:collectionAsList",
         "@container": "@list",
         "@context": {
           "id": "@id",
-          "Jamendo": "http://audiocommons.org/ns/jamendo/service#ResultSet",
-          "Freesound": "http://audiocommons.org/ns/freesound/service#ResultSet",
+          "Jamendo": "http://audiocommons.org/ns/jamendo/sounds/",
+          "Freesound": "http://audiocommons.org/ns/freesound/sounds/",
           "homepage": {"@id": "ac:homepage", "@type": "@id"},
           "url": {"@id": "ac:homepage", "@type": "@id"},
           "title": "dc:title",

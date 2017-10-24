@@ -7,12 +7,14 @@ This JSON-LD mapping option has the following properties:
 - the response is still simple JSON and almost the same as now, but avoiding the usage of `ac:` prefix;
 - a fixed JSON-LD context (for all `/search` requests) is linked using an HTTP header in the response;
 - it requires inference using Audio Commons ontology to derive a consistent RDF graph;
+- it requires enriching the Audio Commons ontology with shortcuts that are only
+  relevant to the mediator;
 - it requires some added axiomatic-triples/specific-ontology for the API service (e.g., association among result sets and services from which are originated);
 - names of services like Freesound and Jamendo are used in JSON responses both to identify service replies and as prefixes for resources, leading to problematic mapping using JSON-LD 1.0.
 
 **Status**: missing mapping of meta properties and service identification
 
-**Test**: passing JSON-LD expansion
+**Test**: JSON-LD expansion to be tested
 
 **TODO**:
 - map meta properties (`.meta`, `.warnings`, and `.errors`)
@@ -61,9 +63,6 @@ JSON-LD Context (e.g., available at `http://audiocommons.org/contexts/main.jsonl
 
   "Jamendo": "http://audiocommons.org/ns/isAudioCollectionFromJamendoAndHasMemberNodeAudioCollectionNodeWithNodeContent_Or_JamendoSounds/",
   "Freesound": "http://audiocommons.org/ns/isAudioCollectionFromFreesoundAndHasMemberNodeAudioCollectionNodeWithNodeContent_Or_FreesoundSounds/",
-  "fs": "http://audiocommons.org/ns/freesound/",
-  "fsSound": "http://audiocommons.org/ns/freesound/sounds/",
-  "fsArtist": "http://audiocommons.org/ns/freesound/artists/"
 }
 ```
 
