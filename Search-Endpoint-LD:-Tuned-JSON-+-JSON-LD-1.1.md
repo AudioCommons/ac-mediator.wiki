@@ -31,6 +31,7 @@ Request: `https://m.audiocommons.org/api/v1/search/text/?q=cars&fields=*`
 JSON-LD Context (e.g., available at `http://audiocommons.org/contexts/main.jsonld`):
 ```
 {
+  "@version": 1.1,
   "ac": "http://audiocommons.org/ns/audiocommons#",
   "dc": "http://purl.org/dc/terms/",
   "cc": "https://creativecommons.org/ns#",

@@ -7,13 +7,15 @@ This JSON-LD mapping option has the following properties:
 - the response is still simple JSON, but different from the current one
   (changing the way individual services are identified and avoiding the usage of
   `ac:` prefix);
-- a fixed JSON-LD context (for all `/search` requests) is linked using an HTTP header in the response;
+- a fixed JSON-LD context (for all `/search` requests) is linked using an HTTP
+  header in the response;
 - it requires inference using Audio Commons ontology to derive a consistent RDF graph;
 - it requires enriching the Audio Commons ontology with shortcuts that are only
   relevant to the mediator;
 - axiomatic-triples/specific-ontology for the API service can possibly be avoided;
 - names of services like Freesound and Jamendo are used in JSON responses both
-  to identify service replies and as prefixes for resources, leading to problematic mapping using JSON-LD 1.0.
+  to identify service replies and as prefixes for resources, leading to
+  problematic mapping using JSON-LD 1.0.
 
 **Status**: missing mapping of meta properties and service identification
 
