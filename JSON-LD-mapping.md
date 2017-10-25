@@ -1,7 +1,8 @@
 <!-- --- title: JSON-LD mapping -->
-# Problems and Challenges
-## Related to existing API
-### Flat JSON
+
+## Problems and Challenges
+### Related to existing API
+#### Flat JSON
 *Problem*: The API `\search\` endpoint returns a flat JSON representation for each audio clip,
 with depth 1 (all properties have directly primitive type values).
 This leads to overuse of "shortcut" properties defined only for the purpose of this mapping.
@@ -10,7 +11,7 @@ This leads to overuse of "shortcut" properties defined only for the purpose of t
 Even with relatively small changes (the maximum depth would be 2, no more),
 mapping to JSON-LD is greatly simplified. Furthermore, having a slightly richer structure,
 could increase the readability also for a developer using just JSON.
-# Examples:
+## Examples:
 * [[Example responses with basic JSON|Example-responses-for-endpoints-(basic-JSON-output)]]
 * Example responses adding JSON-LD mapping
   * `/search`:
