@@ -1,4 +1,4 @@
-# Description
+## Description
 
 An example request to the `/search` endpoint, with a JSON-LD response.
 This the same request as in [the simple JSON example](./Example-responses-for-endpoints-%28basic-JSON-output%29#services-endpoint).
@@ -22,7 +22,7 @@ which is not currently supported by available Python/JS libraries;
 - map meta properties (`.meta`, `.warnings`, and `.errors`)
 - modularize JSON-LD context
 
-# Detailed Example
+## Detailed Example
 
 Request: `https://m.audiocommons.org/api/v1/search/text/?q=cars&fields=*`
 
