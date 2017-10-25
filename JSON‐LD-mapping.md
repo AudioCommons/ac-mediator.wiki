@@ -1,18 +1,34 @@
 <!-- --- title: JSON-LD mapping -->
 
 ## Problems and Challenges
+
 ### Related to existing API
+
 #### Flat JSON
-#### Problem
+
 *Problem*: The API `/search` endpoint returns a flat JSON representation for each audio clip,
 with depth 1 (all properties have directly primitive type values).
 This leads to overuse of "shortcut" properties defined only for the purpose of this mapping.
 
-*Proposal*: This JSON structure may be at least partially enriched
+*Proposal (short term)*: This JSON structure may be at least partially enriched
 (see for example the "Richer JSON" examples below).
 Even with relatively small changes (the maximum depth would be 2, no more),
 mapping to JSON-LD is greatly simplified. Furthermore, having a slightly richer structure,
 could increase the readability also for a developer using just JSON.
+
+#### Flat API
+
+*Problem*: The AudioCommons API don't offer a way to explore the integrated repository:
+the only way to get the data about an audio clip is from a search, even if the client already
+knows the audio clip identifier; there is no way to access data on the author, the collection, etc.
+even if this information is available in the source repository API.
+This is a limit considering both REST API principles and Linked Data principles
+(in the latter case under the lens of JSON-LD mapping). 
+
+*Proposal (long term)*: The AudioCommons ecosystem (through the API mediator or other means) should provide access to a standard view of all the main categories of concepts (e.g., audio clips, authors, collections).
+The view should be accessible through a GET HTTP(S) request that includes in the path the identifier and
+returns a JSON description paired by an appropriate JSON-LD context.
+
 ## Examples:
 * [[Example responses with basic JSON|Example-responses-for-endpoints-(basic-JSON-output)]]
 * Example responses adding JSON-LD mapping
