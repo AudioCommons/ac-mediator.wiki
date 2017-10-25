@@ -10,7 +10,7 @@
 with depth 1 (all properties have directly primitive type values).
 This leads to overuse of "shortcut" properties defined only for the purpose of this mapping.
 
-*Proposal (short term)*: This JSON structure may be at least partially enriched
+*Proposed solution (short term)*: This JSON structure may be at least partially enriched
 (see for example the "Richer JSON" examples below).
 Even with relatively small changes (the maximum depth would be 2, no more),
 mapping to JSON-LD is greatly simplified. Furthermore, having a slightly richer structure,
@@ -25,7 +25,7 @@ even if this information is available in the source repository API.
 This is a limit considering both REST API principles and Linked Data principles
 (in the latter case under the lens of JSON-LD mapping). 
 
-*Proposal (long term)*: The AudioCommons ecosystem (through the API mediator or other means) should provide access to a standard view of all the main categories of concepts (e.g., audio clips, authors, collections).
+*Proposed solution (long term)*: The AudioCommons ecosystem (through the API mediator or other means) should provide access to a standard view of all the main categories of concepts (e.g., audio clips, authors, collections).
 The view should be accessible through a GET HTTP(S) request that includes in the path the identifier and
 returns a JSON description paired by an appropriate JSON-LD context.
 
