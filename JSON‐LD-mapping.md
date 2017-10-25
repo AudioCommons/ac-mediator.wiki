@@ -3,9 +3,11 @@
 ## Problems and Challenges
 ### Related to existing API
 #### Flat JSON
-*Problem*: The API `\search` endpoint returns a flat JSON representation for each audio clip,
+#### Problem
+*Problem*: The API `/search` endpoint returns a flat JSON representation for each audio clip,
 with depth 1 (all properties have directly primitive type values).
 This leads to overuse of "shortcut" properties defined only for the purpose of this mapping.
+
 *Proposal*: This JSON structure may be at least partially enriched
 (see for example the "Richer JSON" examples below).
 Even with relatively small changes (the maximum depth would be 2, no more),
