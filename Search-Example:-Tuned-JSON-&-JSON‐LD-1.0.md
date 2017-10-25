@@ -1,4 +1,4 @@
-# Description
+## Description
 
 An example request to the `/search` endpoint, with a JSON-LD response.
 This the same request as in [the simple JSON example](./Example-responses-for-endpoints-%28basic-JSON-output%29#services-endpoint).
@@ -26,7 +26,7 @@ This JSON-LD mapping option has the following properties:
 - represent service provenance (`acx:fromService`)
 - modularize JSON-LD context
 
-# Detailed Example
+## Detailed Example
 
 Request: `https://m.audiocommons.org/api/v1/search/text/?q=cars&fields=*`
 
