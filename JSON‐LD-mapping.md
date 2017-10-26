@@ -38,6 +38,14 @@ meaning in the case of modular formats (container format + encoding formats)?
 
 *Proposed solution (short term)*: The mapping to the ontology should be a mean also to define well the JSON syntax and semantics.
 
+#### Multiple values disallowed
+
+*Problem*: For some of the properties of an audio clip it would seem natural to allow multiple
+values (e.g., authors, audio files). While this multiplicity may exist in the original services, is then lost in the JSON offered by the mediator for each audio clip.
+
+*Proposed solution (short term)*: Analyse thoroughly concrete cases and enrich JSON structure
+by replacing some single-valued properties with array-valued properties (For a partial example see the "Richer JSON" examples below).
+
 ## Examples:
 * [[Example responses with basic JSON|Example-responses-for-endpoints-(basic-JSON-output)]]
 * Example responses adding JSON-LD mapping
