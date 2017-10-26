@@ -46,6 +46,17 @@ values (e.g., authors, audio files). While this multiplicity may exist in the or
 *Proposed solution (short term)*: Analyse thoroughly concrete cases and enrich JSON structure
 by replacing some single-valued properties with array-valued properties (For a partial example see the "Richer JSON" examples below).
 
+### Related to Audio Commons ontology
+
+#### Missing Service Description
+
+*Problem*: The description of the services is not part of the ontology and it has not been specified yet
+how an existing vocabulary/ontology for the description of services will be used.
+
+*Proposed solution (short/medium term)*: Analyse how to integrate the Audio Commons with existing
+vocabularies/ontologies for the description of services (e.g., hydra).
+Map the service description and metadata of Audio Commons API using the chosen vocabulary(ies).
+
 ## Examples:
 * [[Example responses with basic JSON|Example-responses-for-endpoints-(basic-JSON-output)]]
 * Example responses adding JSON-LD mapping
