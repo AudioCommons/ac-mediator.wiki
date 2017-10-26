@@ -29,6 +29,15 @@ This is a limit considering both REST API principles and Linked Data principles
 The view should be accessible through a GET HTTP(S) request that includes in the path the identifier and
 returns a JSON description paired by an appropriate JSON-LD context.
 
+#### Unspecified JSON Syntax/Semantics
+
+*Problem*: The JSON returned for each result of a `/search` query (each audio clip) is not described.
+Specifically without a reference the semantics are potentially ambiguous:
+e.g., what is the meaning of `.timestamp`? what are the possible values of `.format` and what is its
+meaning in the case of modular formats (container format + encoding formats)?
+
+*Proposed solution (short term)*: The mapping to the ontology should be a mean also to define well the JSON syntax and semantics.
+
 ## Examples:
 * [[Example responses with basic JSON|Example-responses-for-endpoints-(basic-JSON-output)]]
 * Example responses adding JSON-LD mapping
