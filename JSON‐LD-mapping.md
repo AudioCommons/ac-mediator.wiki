@@ -1,5 +1,33 @@
 <!-- --- title: JSON-LD mapping -->
 
+- Background
+- General Proposed Solution
+- Problems and Challenges
+  - Related to the Expressivity of JSON-LD 1.0/1.1 Contexts
+  - Related to Audio Commons ontology
+  - Related to existing API
+- Examples
+
+## Background
+
+The Linked-Data/Semantic-Web initiative aims to share data on the Web in such a way that
+heterogeneous data sets are linked and interoperable.
+The Audio Commons ecosystem, specifically the API and the mediator, aims to
+integrate different existing services and repositories of audio content.
+The current Audio Commons API needs to be enriched by adding to it the semantics
+to will enable broader integration within the linked data paradigm.
+For this purpose an ontology has been defined as part of the project and now it
+has to be integrated in the API.
+
+## General Proposed Solution
+
+We analyse the possible integration of the ontology in the API via JSON-LD,
+a technology designed to represent linked data as JSON.
+JSON-LD allows to keep a typical JSON structure along with a mapping between JSON and
+linked data.
+This mapping is called *JSON-LD context*.
+Here we consider adopting the JSON-LD context approach.
+
 ## Problems and Challenges
 
 ### Related to the Expressivity of JSON-LD 1.0/1.1 Contexts
