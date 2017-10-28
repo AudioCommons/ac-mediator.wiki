@@ -14,8 +14,8 @@ The Linked-Data/Semantic-Web initiative aims to share data on the Web in such a 
 heterogeneous data sets are linked and interoperable.
 The Audio Commons ecosystem, specifically the API and the mediator, aims to
 integrate different existing services and repositories of audio content.
-The current Audio Commons API needs to be enriched by adding to it the semantics
-to will enable broader integration within the linked data paradigm.
+The current Audio Commons API needs to be enriched to enable broader integration
+within the linked data paradigm.
 For this purpose an ontology has been defined as part of the project and now it
 has to be integrated in the API.
 
@@ -27,6 +27,9 @@ JSON-LD allows to keep a typical JSON structure along with a mapping between JSO
 linked data.
 This mapping is called *JSON-LD context*.
 Here we consider adopting the JSON-LD context approach.
+So, the responses from Audio Commons API would continue being simple JSON, to
+which an externally defined JSON-LD context is defined. The link to the JSON-LD
+context can be defined as an HTTP response header.
 
 ## Problems and Challenges
 
