@@ -3,8 +3,8 @@
 - [Background](#background)
 - [General Proposed Solution](#general-proposed-solution)
 - [Problems and Challenges](#problems-and-challenges)
-  - [Related to the Expressivity of JSON-LD 1.0/1.1 Contexts](#related-to-the-expressivity-of-json-ld)
-  - [Related to Audio Commons ontology](#related-to-the-audio-commons-ontology)
+  - [Related to the Expressivity of JSON-LD 1.0/1.1 Contexts](#related-to-the-expressivity-of-json-ld-1011-contexts)
+  - [Related to Audio Commons ontology](#related-to-audio-commons-ontology)
   - [Related to existing API](#related-to-existing-api)
 - [Examples](#examples)
 
