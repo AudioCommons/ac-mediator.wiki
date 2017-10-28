@@ -67,17 +67,11 @@
 *Proposed solution (long term)*: lobby to add the generic case previously
   described in JSON-LD 1.1
 
-#### Ordered Collections Only as `rdf:List`s
-
-*Problem*:
-
-*Proposed solution (short term)*:
-
 #### Limited Mapping of Types
 
 *Problem*: The set of mapping styles that can be used in JSON-LD contexts is
 extremely limited if compared with other similar mapping languages (see for
-example RDBML). Apart from specific cases, in the kind of mapping provided by
+example R2RML). Apart from specific cases, in the kind of mapping provided by
 JSON-LD contexts the generated triple is always in the form
 <variable_subject> constant_property <variable_object>, where <variable_subject>
 corresponds to some JSON object, the constant_property corresponds to key used
@@ -169,8 +163,8 @@ ontology specification should be filled in a "pay as you go" approach.
   `.format` and what is its meaning in the case of modular formats (container
   format + encoding formats)?
 
-*Proposed solution (short term)*: The mapping to the ontology should be a mean
-  also to define well the JSON syntax and semantics.
+*Proposed solution (short term)*: The mapping to the ontology can be a mean
+  also to clarify also the JSON syntax and semantics.
 
 #### Multiple values disallowed
 
