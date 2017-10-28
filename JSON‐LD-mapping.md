@@ -11,7 +11,7 @@
   structure: e.g., the mapping `"@context": {"name": "foaf:name"}` applied to
   the JSON structure
   `{"name": "Bob Marley", "songs": [{"name": "Jamming"}, ...] }`
-  will interpret both `name` keys as `foaf:name`, while for the inner one
+  will interpret both `name` keys as `foaf:name`, although for the inner one
   another property would have been more appropriate.
   In the current Audio Commons API, service names (e.g., Freesound) are used as
   keys to organize both the contents, the warning, and the errors. They are
@@ -27,7 +27,7 @@
 
 #### JSON Indexes Not Supported
 
-*Problem*: In a JSON can make sense to use the keys in an object to represent
+*Problem*: In JSON can make sense to use the keys in an object to represent
   an index over a collection rather than single properties.
   In the existing API the name of the services are used as keys to index the
   contents, the errors, and the warnings.
@@ -40,10 +40,10 @@
   This excludes the cases in which the relationship between the contained node
   and the key is another one.
   In the case of the current Audio Commons API, the service names should be
-  linked by a provenance relationship: i.e., is where a set of data/warnings/errors
+  connected by a provenance relationship: i.e., in that context the service is where a set of data/warnings/errors
   come from.
   A more generic way to deal with indexes has been proposed for JSON-LD 1.1.
-  This improvement would allow a syntax like `"@container": "prov:derivedFrom"`,
+  This improvement would allow a syntax like `"@container": "prov:wasGeneratedBy"`,
   but did not yet make its way in to the current JSON-LD 1.1 specification.
 
 *Proposed solution (short term)*: The only way to have a sensible representation
@@ -76,8 +76,8 @@ JSON-LD contexts the generated triple is always in the form
 <variable_subject> constant_property <variable_object>, where <variable_subject>
 corresponds to some JSON object, the constant_property corresponds to key used
 in that object, and <variable_object> corresponds to its value.
-In practice this is specifically limiting for the impossibility of giving types
-to generated resources according to their position in the JSON structure.
+One of the practical effects of this limit is the impossibility of giving types
+to most generated resources (which could be typed according to their position in the JSON structure).
 
 *Proposed solution (short/medium term)*: A way to add the missing types is to use some
 sort of inference on the returned graph, by using (a part of) the ontology.
@@ -87,12 +87,12 @@ We should document a way this entailment can be easily realized in an example
 client.
 
 *Proposed solution (medium/long term)*: The limit of the previous solution is
-that the used ontology must be linked off-band.
+that the ontology must be linked to the RDF result off-band.
 We should research ways to associate in-band an RDF content with an ontology.
 
 *Further comment*: This big limitation cast a doubt on the usefulness of the
 whole JSON + JSON-LD context mechanism.
-Considering, that on top of the JSON-LD mapping the RDF data have still to be
+Considering that, on top of the JSON-LD mapping, the RDF data have still to be
 transformed, why not to have a native linked data API (i.e., a hydra/ldp API
 that consumes and produces JSON-LD)?
 
@@ -143,7 +143,7 @@ ontology specification should be filled in a "pay as you go" approach.
   repository: the only way to get the data about an audio clip is from a search,
   even if the client already knows the audio clip identifier; there is no way to
   access data on the author, the collection, etc. even if this information is
-  available in the source repository API.
+  available in the source repositories APIs.
   This is a limit considering both REST API principles and Linked Data
   principles (in the latter case under the lens of JSON-LD mapping).
 
@@ -158,24 +158,24 @@ ontology specification should be filled in a "pay as you go" approach.
 
 *Problem*: The JSON returned for each result of a `/search` query (each audio
   clip) is not described.
-  Specifically without a reference the semantics are potentially ambiguous:
+  Specifically, without a reference, the semantics are potentially ambiguous:
   e.g., what is the meaning of `.timestamp`? what are the possible values of
   `.format` and what is its meaning in the case of modular formats (container
   format + encoding formats)?
 
-*Proposed solution (short term)*: The mapping to the ontology can be a mean
-  also to clarify also the JSON syntax and semantics.
+*Proposed solution (short term)*: The mapping to the ontology can be a means
+  to also clarify the JSON syntax and semantics.
 
 #### Multiple values disallowed
 
-*Problem*: For some of the properties of an audio clip it would seem natural to
+*Problem*: For some of the properties of an audio clip it could be useful to
   allow multiple values (e.g., authors, audio files). While this multiplicity
   may exist in the original services, is then lost in the JSON offered by the
   mediator for each audio clip.
 
 *Proposed solution (short term)*: Analyse thoroughly concrete cases and enrich
   JSON structure by replacing some single-valued properties with array-valued
-  properties (For a partial example see the "Richer JSON" examples below).
+  properties (for a partial example see the "Richer JSON" examples below).
 
 ## Examples:
 * [[Example responses with basic JSON|Example-responses-for-endpoints-(basic-JSON-output)]]
