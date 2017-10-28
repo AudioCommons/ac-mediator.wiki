@@ -1,6 +1,6 @@
 <!-- --- title: JSON-LD mapping -->
 
-- [Background|(#background)
+- [Background](#background)
 - General Proposed Solution
 - Problems and Challenges
   - Related to the Expressivity of JSON-LD 1.0/1.1 Contexts
